@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Manoj S K | Computer Science Student &amp; Aspiring Software Development Engineer</title>
+
+    <link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" />
+    <link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" />
+    <link rel="prefetch" href="../css/paper.css" />
+    <link rel="prefetch" href="../js/paper.js" />
+    <link rel="prefetch" href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" />
+    <link rel="prefetch" href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" />
+
+
+    <link rel="prefetch" href="../img/favicon.svg" />
+
+    <meta name="description" content="Manoj S K is a Computer Science student at Atria Institute of Technology in Bengaluru, interested in full-stack development, AI, and practical software products." />
+    <meta name="keywords" content="Manoj S K, Computer Science, Atria Institute of Technology, Full-Stack Development, Artificial Intelligence, Software Engineering, Portfolio" />
+    <meta name="author" content="Manoj S K" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:title" content="Manoj S K | Computer Science Student &amp; Aspiring Software Development Engineer" />
+    <meta property="og:description" content="Manoj S K is a Computer Science student at Atria Institute of Technology in Bengaluru, interested in full-stack development, AI, and practical software products." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Manoj S K Portfolio" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Manoj S K | Computer Science Student &amp; Aspiring Software Development Engineer" />
+    <meta name="twitter:description" content="Manoj S K is a Computer Science student at Atria Institute of Technology in Bengaluru, interested in full-stack development, AI, and practical software products." />
+
+    <meta name="DC.title" content="Manoj S K - Computer Science Student Portfolio" />
+    <meta name="DC.creator" content="Manoj S K" />
+    <meta name="DC.subject" content="Computer Science Portfolio" />
+    <meta name="DC.description" content="Computer Science student interested in software engineering, full-stack development, and artificial intelligence" />
+    <meta name="DC.date" content="2026" />
+    <meta name="DC.type" content="Portfolio" />
+    <meta name="DC.language" content="en" />
+
+    <link rel="icon" type="image/svg+xml" href="../img/favicon.svg" />
+    <link rel="shortcut icon" type="image/svg+xml" href="../img/favicon.svg" />
+    <link rel="apple-touch-icon" href="../img/favicon.svg" />
+
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Manoj S K","jobTitle":"Computer Science Student · Aspiring Software Development Engineer","description":"B.E. Computer Science student at Atria Institute of Technology in Bengaluru, with expected graduation in 2028.","email":"manojsk709@gmail.com","sameAs":["https://github.com/manojcodes17","https://www.linkedin.com/in/manoj-s-k-17062a39a","https://www.instagram.com/manoj17.0/"],"affiliation":{"@type":"EducationalOrganization","name":"Atria Institute of Technology"},"knowsLanguage":["Kannada","English"],"address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressRegion":"Karnataka","addressCountry":"India"}}
+</script>
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Manoj S K Portfolio","description":"Portfolio of Manoj S K, a Computer Science student interested in full-stack development, artificial intelligence, and practical software products.","creator":{"@type":"Person","name":"Manoj S K"}}
+</script>
+
+    <link crossorigin="" href="../css/paper.css" rel="stylesheet" />
+    <meta content="yes" name="mobile-web-app-capable" />
+    <meta content="black" name="apple-mobile-web-app-status-bar-style" />
+    <meta content="Manoj S K Portfolio" name="apple-mobile-web-app-title" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+      body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      body::before {
+        background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJmIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjciIG51bU9jdGF2ZXM9IjMiLz48L2ZpbHRlcj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWx0ZXI9InVybCgjZikiIG9wYWNpdHk9IjAuMDMiLz48L3N2Zz4=");
+        background-repeat: repeat;
+        opacity: 0.4;
+      }
+
+      nav {
+        transition: all 0.5s ease-out;
+      }
+
+      nav.hidden-scroll {
+        transform: translateY(-100%) !important;
+      }
+
+      @media (hover: none) and (pointer: coarse) {
+        nav.hidden-scroll {
+          transform: translateY(0) !important;
+        }
+      }
+
+      nav::after {
+        content: "";
+        position: absolute;
+        top: -100px;
+        left: 0;
+        right: 0;
+        width: 100vw;
+        height: 100px;
+        background-color: hsl(var(--background) / 0.9);
+        z-index: 2;
+      }
+
+      @supports (padding-top: env(safe-area-inset-top)) {
+        nav {
+          padding-top: env(safe-area-inset-top);
+        }
+      }
+
+      .bg-blob {
+        position: fixed;
+        border-radius: 50%;
+        filter: blur(80px);
+        opacity: 0.25;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      .blob-1 {
+        top: -10%;
+        left: -5%;
+        width: 40vw;
+        height: 40vw;
+        background: radial-gradient(
+          circle,
+          rgba(255, 107, 53, 0.2) 0%,
+          rgba(255, 107, 53, 0) 70%
+        );
+      }
+
+      .blob-2 {
+        bottom: -10%;
+        right: -5%;
+        width: 35vw;
+        height: 35vw;
+        background: radial-gradient(
+          circle,
+          rgba(139, 139, 115, 0.15) 0%,
+          rgba(139, 139, 115, 0) 70%
+        );
+      }
+
+      .blob-3 {
+        top: 30%;
+        right: -10%;
+        width: 25vw;
+        height: 25vw;
+        background: radial-gradient(
+          circle,
+          rgba(232, 232, 227, 0.3) 0%,
+          rgba(232, 232, 227, 0) 70%
+        );
+      }
+
+      .diagonal-lines {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 0;
+        background-image: repeating-linear-gradient(
+          45deg,
+          rgba(0, 0, 0, 0.02) 0px,
+          rgba(0, 0, 0, 0.02) 2px,
+          transparent 2px,
+          transparent 8px
+        );
+      }
+
+      ._blank {
+        margin-top: 50px;
+        height: 100px;
+        background-image: repeating-linear-gradient(
+          45deg,
+          rgba(0, 0, 0, 0.03) 0px,
+          rgba(0, 0, 0, 0.03) 2px,
+          transparent 2px,
+          transparent 8px
+        );
+      }
+
+      #root > div {
+        position: relative;
+        z-index: 2;
+      }
+      .works-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-auto-rows: 280px;
+        gap: 1.5rem;
+      }
+
+      .work-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 0px;
+        cursor: pointer;
+      }
+
+      .work-item--large {
+        grid-column: span 2;
+        grid-row: span 1;
+      }
+
+      .work-item--portrait {
+        grid-column: span 1;
+        grid-row: span 2;
+      }
+
+      .work-item--portrait-large {
+        grid-column: span 2;
+        grid-row: span 2;
+      }
+
+      .work-item--small {
+        grid-column: span 1;
+        grid-row: span 1;
+      }
+
+      .work-item--landscape {
+        grid-column: span 2;
+        grid-row: span 1;
+      }
+
+      .work-item--featured {
+        grid-column: span 3;
+        grid-row: span 2;
+      }
+
+      .work-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s cubic-bezier(0.2, 0, 0, 1);
+      }
+
+      .work-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.7) 0%,
+          rgba(0, 0, 0, 0.2) 50%,
+          transparent 100%
+        );
+        display: flex;
+        align-items: flex-end;
+        padding: 1.5rem;
+        opacity: 1;
+        transition: opacity 0.3s ease;
+      }
+
+      .work-item:hover .work-overlay {
+        opacity: 0;
+      }
+
+      .work-item:hover .work-img {
+        transform: scale(1.05);
+      }
+
+      .work-info {
+        transform: translateY(0);
+        transition: transform 0.3s ease;
+      }
+
+      .work-item:hover .work-info {
+        transform: translateY(20px);
+      }
+
+      .work-title {
+        font-family: var(--font-heading);
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: white;
+        margin-bottom: 0.25rem;
+      }
+
+      .work-category {
+        font-family: var(--font-mono);
+        font-size: 0.7rem;
+        letter-spacing: 0.1em;
+        color: rgba(255, 255, 255, 0.7);
+        text-transform: uppercase;
+      }
+
+      .section-watermark {
+        position: absolute;
+        top: 50%;
+        left: -5%;
+        transform: translateY(-50%) rotate(-90deg);
+        font-family: var(--font-heading);
+        font-size: clamp(12rem, 25vw, 30rem);
+        font-weight: 900;
+        color: rgba(0, 0, 0, 0.02);
+        white-space: nowrap;
+        pointer-events: none;
+        z-index: 0;
+        letter-spacing: -0.05em;
+        user-select: none;
+        transition: all 0.5s ease-out;
+      }
+
+      .section-watermark:hover {
+        color: rgba(0, 0, 0, 0.05);
+        transform: translateY(-50%) rotate(-90deg) scale(1.05);
+      }
+
+      .section-watermark.flip {
+        left: auto;
+        right: -5%;
+        transform: translateY(-50%) rotate(90deg);
+      }
+
+      .pdf-gallery {
+        position: relative;
+        width: 100%;
+        height: 600px;
+        border-bottom: 0.5px solid rgba(0, 0, 0, 0.1);
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.6) 0%,
+          rgba(255, 255, 255, 0.4) 50%,
+          rgba(255, 255, 255, 0.02) 100%
+        );
+      }
+
+      .pdf-gallery img {
+        position: absolute;
+        width: 40%;
+        height: auto;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow:
+          0 0px 2px rgba(0, 0, 0, 0.01),
+          0 4px 8px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s ease-out;
+      }
+
+      .pdf-gallery img.page:nth-child(1) {
+        transform: translate(-50%, -50%) rotate(3deg);
+      }
+
+      .pdf-gallery img.page:nth-child(2) {
+        transform: translate(-50%, -50%) rotate(6deg);
+      }
+
+      .pdf-gallery img.page:nth-child(3) {
+        transform: translate(-50%, -50%) rotate(9deg);
+      }
+
+      .pdf-gallery:hover img.cover {
+        transform: translate(-50%, -50%) rotate(-5deg);
+      }
+
+      .pdf-gallery:hover img.page:nth-child(1) {
+        transform: translate(calc(-50% + 30px), calc(-50% - 30px)) rotate(15deg);
+      }
+
+      .pdf-gallery:hover img.page:nth-child(2) {
+        transform: translate(calc(-50% - 40px), calc(-50% + 40px))
+          rotate(-15deg);
+      }
+
+      .pdf-gallery:hover img.page:nth-child(3) {
+        transform: translate(calc(-50% + 50px), calc(-50% + 50px)) rotate(28deg);
+      }
+
+      .nadrilleno-player {
+        padding: 3rem 1.5rem;
+        background: #ffffff;
+        border-top: 1px solid #eaeaea;
+        border-bottom: 1px solid #eaeaea;
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .nadrilleno-container {
+        display: flex;
+        gap: 50px;
+        width: 90vw;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      .nadrilleno-content {
+        text-align: left;
+        letter-spacing: -0.01em;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+      }
+
+      .nadrilleno-header {
+        margin-bottom: 1.2rem;
+      }
+
+      .nadrilleno-label {
+        font-family: "SF Mono", "Fira Code", monospace;
+        font-size: 0.7rem;
+        font-weight: 500;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+      }
+
+      .nadrilleno-track {
+        margin-bottom: 1.5rem;
+      }
+
+      .nadrilleno-title {
+        font-size: 2.8rem;
+        font-weight: 800;
+        margin: 0 0 0.25rem 0;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        color: #1a1a1a;
+        text-transform: uppercase;
+      }
+
+      .nadrilleno-artist {
+        font-size: 1rem;
+        font-weight: 450;
+        color: #5c5c5c;
+        margin: 0;
+        letter-spacing: -0.2px;
+      }
+
+      .nadrilleno-progress-area {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin: 1.8rem 0 1.5rem 0;
+      }
+
+      .nadrilleno-time {
+        font-family: "SF Mono", monospace;
+        font-size: 0.7rem;
+        font-weight: 450;
+        color: #8c8c8c;
+        min-width: 38px;
+        letter-spacing: 0.2px;
+      }
+
+      .nadrilleno-slider {
+        flex: 1;
+        height: 3px;
+        -webkit-appearance: none;
+        background: #e2e2e2;
+        border-radius: 3px;
+        outline: none;
+        cursor: pointer;
+      }
+
+      .nadrilleno-slider::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        width: 10px;
+        height: 10px;
+        background: #1a1a1a;
+        border-radius: 50%;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        transition: 0.1s;
+      }
+
+      .nadrilleno-slider::-webkit-slider-thumb:hover {
+        transform: scale(1.2);
+        background: #000;
+      }
+
+      .nadrilleno-footer {
+        margin-bottom: 1.2rem;
+        border-top: 1px dashed #ececec;
+        padding-top: 1rem;
+      }
+
+      .nadrilleno-label-small {
+        font-family: "SF Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.22em;
+        color: #b0b0b0;
+        text-transform: uppercase;
+      }
+
+      .nadrilleno-controls {
+        display: flex;
+        align-items: center;
+        margin-top: 0.5rem;
+      }
+
+      .nadrilleno-controls > div {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .nadrilleno-play-btn {
+        background: none;
+        border: 1px solid #d4d4d4;
+        font-size: 0.9rem;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        color: #2c2c2c;
+        font-family: monospace;
+        transition: all 0.2s ease;
+        background: #fafafa;
+      }
+
+      .nadrilleno-play-btn:hover {
+        background: #1a1a1a;
+        color: white;
+        border-color: #1a1a1a;
+      }
+
+      .nadrilleno-status {
+        font-family: monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.1em;
+        color: #aaa;
+        text-transform: lowercase;
+      }
+
+      .nadrilleno-icon-btn {
+        background: none;
+        border: 1px solid #d4d4d4;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        color: #2c2c2c;
+        transition: all 0.2s ease;
+        background: #fafafa;
+      }
+      .nadrilleno-icon-btn:hover {
+        background: #1a1a1a;
+        color: white;
+        border-color: #1a1a1a;
+      }
+      .play-btn {
+        width: 42px;
+        height: 42px;
+        background: #1a1a1a;
+        color: white;
+        border-color: #1a1a1a;
+      }
+      .play-btn:hover {
+        background: #ff6b35;
+        border-color: #ff6b35;
+      }
+      .nadrilleno-volume {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-left: 8px;
+      }
+      .nadrilleno-volume-slider {
+        width: 100px;
+        height: 3px;
+        -webkit-appearance: none;
+        background: #e2e2e2;
+        border-radius: 3px;
+      }
+      .nadrilleno-volume-slider::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        width: 10px;
+        height: 10px;
+        background: #1a1a1a;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+      @media (max-width: 550px) {
+        .nadrilleno-title {
+          font-size: 2rem;
+        }
+        .nadrilleno-progress-area {
+          gap: 0.5rem;
+        }
+        .nadrilleno-player {
+          padding: 2rem 1rem;
+        }
+        .nadrilleno-volume-slider {
+          width: 60px;
+        }
+        .nadrilleno-icon-btn {
+          width: 32px;
+          height: 32px;
+        }
+        .play-btn {
+          width: 38px;
+          height: 38px;
+        }
+      }
+
+      @media (max-width: 1024px) {
+        .works-grid {
+          grid-template-columns: repeat(2, 1fr);
+          grid-auto-rows: minmax(220px, auto);
+          gap: 1rem;
+          grid-auto-flow: dense;
+        }
+
+        .work-item--large,
+        .work-item--featured,
+        .work-item--landscape {
+          grid-column: span 2;
+        }
+
+        .work-item--portrait,
+        .work-item--portrait-large {
+          grid-row: span 2;
+        }
+
+        .work-item--portrait-large {
+          grid-column: span 2;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .section-watermark {
+          /* Bigger on mobile for more impact */
+          font-size: clamp(24rem, 40vw, 60rem);
+        }
+        .works-grid {
+          grid-template-columns: 1fr;
+          grid-auto-rows: auto;
+          gap: 1rem;
+        }
+
+        .work-item {
+          grid-column: span 1 !important;
+          grid-row: span 1 !important;
+        }
+
+        .work-item--portrait,
+        .work-item--portrait-large {
+          aspect-ratio: 3 / 4;
+        }
+
+        .work-item--large,
+        .work-item--featured,
+        .work-item--landscape {
+          aspect-ratio: 16 / 9;
+        }
+
+        .work-item--small {
+          aspect-ratio: 4 / 3;
+        }
+
+        .work-img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          display: block;
+        }
+
+        .pdf-gallery {
+          height: 400px;
+        }
+
+        .nadrilleno-container {
+          flex-direction: column;
+          gap: 30px;
+        }
+
+        .nadrilleno-container img {
+          width: 80%;
+          height: auto;
+          margin: 0 auto;
+          margin-top: 10%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="loading">
+      <div class="spinner"></div>
+    </div>
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+    <div class="diagonal-lines"></div>
+    <div id="root">
+      <div class="min-h-screen bg-background text-foreground">
+        <nav
+          class="fixed top-0 left-0 right-0 opacity-0 translate-y-full z-50 transition-all duration-500 bg-background/90 backdrop-blur-xl border-b border-border shadow-sm"
+        >
+          <div
+            class="max-w-[1400px] mx-auto px-6 md:px-10 py-5 flex items-center justify-between"
+          >
+            <a
+              href="#home"
+              class="font-mono text-xs tracking-[0.2em] text-muted-foreground hover:text-primary transition-colors"
+              >COMPUTER SCIENCE STUDENT</a
+            >
+            <ul class="hidden md:flex items-center gap-8">
+              <li>
+                <a
+                  href="#about"
+                  class="font-mono text-xs tracking-[0.15em] uppercase text-muted-foreground hover:text-foreground transition-colors duration-300 relative group"
+                  >About<span
+                    class="absolute -bottom-1 left-0 w-0 h-px bg-primary transition-all duration-300 group-hover:w-full"
+                  ></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="#knowledge"
+                  class="font-mono text-xs tracking-[0.15em] uppercase text-muted-foreground hover:text-foreground transition-colors duration-300 relative group"
+                  >Knowledge<span
+                    class="absolute -bottom-1 left-0 w-0 h-px bg-primary transition-all duration-300 group-hover:w-full"
+                  ></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="#projects"
+                  class="font-mono text-xs tracking-[0.15em] uppercase text-muted-foreground hover:text-foreground transition-colors duration-300 relative group"
+                  >Projects<span
+                    class="absolute -bottom-1 left-0 w-0 h-px bg-primary transition-all duration-300 group-hover:w-full"
+                  ></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="#experience"
+                  class="font-mono text-xs tracking-[0.15em] uppercase text-muted-foreground hover:text-foreground transition-colors duration-300 relative group"
+                  >Experience<span
+                    class="absolute -bottom-1 left-0 w-0 h-px bg-primary transition-all duration-300 group-hover:w-full"
+                  ></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="font-mono text-xs tracking-[0.15em] uppercase text-muted-foreground hover:text-foreground transition-colors duration-300 relative group"
+                  >Contact<span
+                    class="absolute -bottom-1 left-0 w-0 h-px bg-primary transition-all duration-300 group-hover:w-full"
+                  ></span
+                ></a>
+              </li>
+            </ul>
+            <button class="md:hidden text-foreground z-50" style="padding: 10px;">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-menu"
+              >
+                <line x1="4" x2="20" y1="12" y2="12"></line>
+                <line x1="4" x2="20" y1="6" y2="6"></line>
+                <line x1="4" x2="20" y1="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </nav>
+        <section id="home" class="min-h-screen relative flex flex-col justify-center overflow-hidden"><div class="absolute inset-0 opacity-[0.4]" style="background-image: linear-gradient(rgba(0,0,0,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.06) 1px, transparent 1px); background-size: 40px 40px;"></div><div class="max-w-[1400px] mx-auto px-6 md:px-10 w-full pt-28 md:pt-0"><div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-4 items-center"><div class="lg:col-span-7 xl:col-span-8"><p class="font-mono text-xs tracking-[0.2em] text-primary mb-6">[ COMPUTER SCIENCE STUDENT · ASPIRING SOFTWARE DEVELOPMENT ENGINEER ]</p><div class="space-y-0"><div class="flex overflow-hidden"><span class="font-heading text-[clamp(3.5rem,12vw,10rem)] font-black leading-[0.85] tracking-[-0.04em] text-foreground">M</span><span class="font-heading text-[clamp(3.5rem,12vw,10rem)] font-black leading-[0.85] tracking-[-0.04em] text-foreground">a</span><span class="font-heading text-[clamp(3.5rem,12vw,10rem)] font-black leading-[0.85] tracking-[-0.04em] text-foreground">n</span><span class="font-heading text-[clamp(3.5rem,12vw,10rem)] font-black leading-[0.85] tracking-[-0.04em] text-foreground">o</span><span class="font-heading text-[clamp(3.5rem,12vw,10rem)] font-black leading-[0.85] tracking-[-0.04em] text-foreground">j</span></div><div class="flex overflow-hidden"><span class="font-heading text-[clamp(3.5rem,12vw,10rem)] font-black leading-[0.85] tracking-[-0.04em] text-foreground">S</span><span class="font-heading text-[clamp(3.5rem,12vw,10rem)] font-black leading-[0.85] tracking-[-0.04em] text-foreground">&nbsp;</span><span class="font-heading text-[clamp(3.5rem,12vw,10rem)] font-black leading-[0.85] tracking-[-0.04em] text-foreground">K</span></div></div><div class="mt-8 max-w-lg"><p class="text-muted-foreground text-sm md:text-base leading-relaxed">I'm a Computer Science student at Atria Institute of Technology in Bengaluru, interested in full-stack development, AI, and building practical software products.</p></div><div class="mt-8 flex flex-wrap items-center gap-6"><a href="mailto:manojsk709@gmail.com" class="group flex items-center gap-3 bg-foreground text-background px-6 py-3 font-mono text-xs tracking-[0.15em] uppercase hover:bg-primary hover:text-white transition-all">Email <span class="inline-block transition-transform group-hover:translate-x-1">→</span></a><div class="flex items-center gap-4"><a href="https://www.linkedin.com/in/manoj-s-k-17062a39a" target="_blank" rel="noopener noreferrer" class="text-muted-foreground hover:text-primary transition-colors">LinkedIn</a><a href="https://github.com/manojcodes17" target="_blank" rel="noopener noreferrer" class="text-muted-foreground hover:text-primary transition-colors">GitHub</a><a href="https://www.instagram.com/manoj17.0/" target="_blank" rel="noopener noreferrer" class="text-muted-foreground hover:text-primary transition-colors">Instagram</a></div></div></div><div class="lg:col-span-5 xl:col-span-4 relative"><div class="relative aspect-[3/4] max-w-[400px] mx-auto lg:ml-auto overflow-hidden"><img src="../img/manoj-profile.webp" alt="Manoj S K" class="w-full h-full object-cover grayscale contrast-110" style="object-position: center 34%;" /><div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div></div><div class="absolute -bottom-4 -right-4 font-mono text-[10px] text-muted-foreground/40 tracking-widest">B.E. COMPUTER SCIENCE</div></div></div></div><div class="absolute bottom-8 left-1/2 -translate-x-1/2"><div style="transform: translateY(6.71688px)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down text-muted-foreground"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg></div></div></section>
+        <section class="_blank h-[100px]"></section>
+        <section id="about" class="py-24 md:py-32 relative overflow-hidden"><div class="section-watermark">MSK</div><div class="max-w-[1400px] mx-auto px-6 md:px-10"><div><h2 class="font-heading text-4xl md:text-6xl font-black tracking-tight">ABOUT ME <span class="text-primary">/</span></h2></div><div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-12 md:mt-16"><div class="relative overflow-hidden aspect-[16/9]"><img src="../img/manoj-profile.webp" alt="Manoj S K" class="w-full h-full object-cover" style="object-position: center 30%;" /><div class="absolute inset-0 bg-gradient-to-r from-background/60 to-transparent"></div></div><div class="space-y-8"><div><p class="font-mono text-xs text-primary tracking-[0.15em] mb-3">(education)</p><p class="text-foreground/90 leading-relaxed">I'm pursuing a B.E. in Computer Science at Atria Institute of Technology, with expected graduation in 2028.</p></div><div><p class="font-mono text-xs text-primary tracking-[0.15em] mb-3">(about)</p><p class="text-foreground/90 leading-relaxed">I'm interested in software engineering, full-stack development, and artificial intelligence. I enjoy building practical applications, exploring new technologies, and solving real-world problems through code.</p></div></div></div><div class="my-16 md:my-20 h-px bg-border"></div><div class="grid grid-cols-1 lg:grid-cols-2 gap-16"><div><h3 class="font-mono text-xs tracking-[0.2em] text-muted-foreground mb-8">/ LANGUAGES</h3><div class="space-y-4"><div class="flex items-baseline gap-4 group"><span class="font-mono text-xs text-muted-foreground/50">(01)</span><span class="font-heading text-lg font-medium group-hover:text-primary transition-colors">Kannada</span><span class="flex-1 border-b border-dotted border-border/50"></span><span class="font-mono text-xs text-muted-foreground">Native</span></div><div class="flex items-baseline gap-4 group"><span class="font-mono text-xs text-muted-foreground/50">(02)</span><span class="font-heading text-lg font-medium group-hover:text-primary transition-colors">English</span><span class="flex-1 border-b border-dotted border-border/50"></span><span class="font-mono text-xs text-muted-foreground">Intermediate</span></div></div></div><div><h3 class="font-mono text-xs tracking-[0.2em] text-muted-foreground mb-8">/ EDUCATION</h3><div class="space-y-6"><div class="border-l border-border pl-6 py-2 hover:border-primary transition-colors"><p class="font-mono text-xs text-muted-foreground/50 mb-2">(degree)</p><p class="font-heading text-lg font-semibold">Atria Institute of Technology</p><p class="text-sm text-muted-foreground mt-1">B.E. Computer Science</p><p class="font-mono text-xs text-muted-foreground mt-1">Bengaluru, Karnataka</p></div><div class="border-l border-border pl-6 py-2 hover:border-primary transition-colors"><p class="font-mono text-xs text-muted-foreground/50 mb-2">(expected graduation)</p><p class="font-heading text-lg font-semibold">Expected Graduation</p><p class="text-sm text-muted-foreground mt-1">2028</p></div></div></div></div></div></section>
+        <div class="py-12 border-y border-border overflow-hidden"><div class="flex items-center gap-8 whitespace-nowrap"><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Java<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Python<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">C<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">C++<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">JavaScript<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">TypeScript<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">SQL<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">HTML<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">CSS<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">React<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Next.js<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Node.js<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Express.js<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">PostgreSQL<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">MySQL<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">MongoDB<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Git<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">GitHub<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Docker<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Figma<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Full-Stack Development<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Artificial Intelligence<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Java<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Python<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">C<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">C++<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">JavaScript<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">TypeScript<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">SQL<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">HTML<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">CSS<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">React<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Next.js<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Node.js<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Express.js<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">PostgreSQL<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">MySQL<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">MongoDB<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Git<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">GitHub<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Docker<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Figma<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Full-Stack Development<span class="ml-8 text-primary/30">•</span></span><span class="font-mono text-xs tracking-[0.1em] text-muted-foreground/60 uppercase flex-shrink-0">Artificial Intelligence<span class="ml-8 text-primary/30">•</span></span></div></div>
+<section id="knowledge" class="py-24 md:py-32 relative overflow-hidden">
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-background via-secondary/60 to-background"
+          ></div>
+          <div class="section-watermark">SKILLS</div>
+          <div class="max-w-[1400px] mx-auto px-6 md:px-10 relative z-10">
+            <div
+              class="flex flex-col md:flex-row md:items-baseline md:justify-between mb-16"
+              style="opacity: 1; transform: none"
+            >
+              <h2
+                class="font-heading text-4xl md:text-6xl font-black tracking-tight"
+              >
+                KNOWLEDGE <span class="text-primary">/</span>
+              </h2>
+              <p
+                class="font-mono text-xs text-muted-foreground tracking-[0.2em] mt-4 md:mt-0"
+              >
+                / SKILLS
+              </p>
+            </div>
+            <div class="space-y-0 divide-y divide-border/50"><div class="group grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 py-8 md:py-10 hover:bg-white/[0.02] transition-colors px-4 -mx-4"><div class="md:col-span-1"><span class="font-mono text-4xl md:text-5xl font-light text-foreground/[0.06] group-hover:text-primary/20 transition-colors">01</span></div><div class="md:col-span-3"><h3 class="font-heading text-xl md:text-2xl font-bold group-hover:text-primary transition-colors">Programming Languages</h3></div><div class="md:col-span-8"><p class="text-muted-foreground text-sm md:text-base leading-relaxed max-w-2xl">Java, Python, C, C++, JavaScript, TypeScript, and SQL.</p></div></div>
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 py-8 md:py-10 hover:bg-white/[0.02] transition-colors px-4 -mx-4"><div class="md:col-span-1"><span class="font-mono text-4xl md:text-5xl font-light text-foreground/[0.06] group-hover:text-primary/20 transition-colors">02</span></div><div class="md:col-span-3"><h3 class="font-heading text-xl md:text-2xl font-bold group-hover:text-primary transition-colors">Frontend Development</h3></div><div class="md:col-span-8"><p class="text-muted-foreground text-sm md:text-base leading-relaxed max-w-2xl">HTML, CSS, React, and Next.js.</p></div></div>
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 py-8 md:py-10 hover:bg-white/[0.02] transition-colors px-4 -mx-4"><div class="md:col-span-1"><span class="font-mono text-4xl md:text-5xl font-light text-foreground/[0.06] group-hover:text-primary/20 transition-colors">03</span></div><div class="md:col-span-3"><h3 class="font-heading text-xl md:text-2xl font-bold group-hover:text-primary transition-colors">Backend Development</h3></div><div class="md:col-span-8"><p class="text-muted-foreground text-sm md:text-base leading-relaxed max-w-2xl">Node.js and Express.js.</p></div></div>
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 py-8 md:py-10 hover:bg-white/[0.02] transition-colors px-4 -mx-4"><div class="md:col-span-1"><span class="font-mono text-4xl md:text-5xl font-light text-foreground/[0.06] group-hover:text-primary/20 transition-colors">04</span></div><div class="md:col-span-3"><h3 class="font-heading text-xl md:text-2xl font-bold group-hover:text-primary transition-colors">Databases</h3></div><div class="md:col-span-8"><p class="text-muted-foreground text-sm md:text-base leading-relaxed max-w-2xl">PostgreSQL, MySQL, and MongoDB.</p></div></div>
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 py-8 md:py-10 hover:bg-white/[0.02] transition-colors px-4 -mx-4"><div class="md:col-span-1"><span class="font-mono text-4xl md:text-5xl font-light text-foreground/[0.06] group-hover:text-primary/20 transition-colors">05</span></div><div class="md:col-span-3"><h3 class="font-heading text-xl md:text-2xl font-bold group-hover:text-primary transition-colors">Development Tools</h3></div><div class="md:col-span-8"><p class="text-muted-foreground text-sm md:text-base leading-relaxed max-w-2xl">Git, GitHub, Docker, and Figma.</p></div></div>
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 py-8 md:py-10 hover:bg-white/[0.02] transition-colors px-4 -mx-4"><div class="md:col-span-1"><span class="font-mono text-4xl md:text-5xl font-light text-foreground/[0.06] group-hover:text-primary/20 transition-colors">06</span></div><div class="md:col-span-3"><h3 class="font-heading text-xl md:text-2xl font-bold group-hover:text-primary transition-colors">Full-Stack Development</h3></div><div class="md:col-span-8"><p class="text-muted-foreground text-sm md:text-base leading-relaxed max-w-2xl">Interested in building practical full-stack applications.</p></div></div>
+<div class="group grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 py-8 md:py-10 hover:bg-white/[0.02] transition-colors px-4 -mx-4"><div class="md:col-span-1"><span class="font-mono text-4xl md:text-5xl font-light text-foreground/[0.06] group-hover:text-primary/20 transition-colors">07</span></div><div class="md:col-span-3"><h3 class="font-heading text-xl md:text-2xl font-bold group-hover:text-primary transition-colors">Artificial Intelligence</h3></div><div class="md:col-span-8"><p class="text-muted-foreground text-sm md:text-base leading-relaxed max-w-2xl">An area of interest involving AI and practical software applications.</p></div></div></div>
+          </div>
+        </section>
+        <section class="_blank"></section>
+        <section id="projects" class="py-24 md:py-32 relative overflow-hidden"><div class="section-watermark flip">PROJECTS</div><div class="max-w-[1400px] mx-auto px-6 md:px-10"><h2 class="font-heading text-4xl md:text-6xl font-black tracking-tight mb-4">SELECTED PROJECTS <span class="text-primary">/</span></h2><p class="font-mono text-xs text-muted-foreground tracking-[0.15em] mb-16">PRACTICAL SOFTWARE PROJECTS</p><div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-border">
+<a href="https://rail-seat.vercel.app/" target="_blank" rel="noopener noreferrer" class="group bg-background p-8 md:p-10 hover:bg-secondary/50 transition-all duration-500 relative"><div class="flex items-start justify-between mb-6"><span class="font-mono text-[10px] text-muted-foreground/40 tracking-widest">PRJ_001</span><span class="text-primary">↗</span></div><h3 class="font-heading text-2xl md:text-3xl font-bold mb-3 group-hover:text-primary transition-colors">RailSeat – Train Booking &amp; Seat Selection Platform</h3><p class="text-sm text-muted-foreground leading-relaxed mb-6">A train booking platform that lets users search train routes, explore travel classes, inspect interactive coach layouts, and select specific berths. Conditional MongoDB holds help prevent double-booking, while Socket.IO synchronizes berth availability across sessions. Checkout and PNR issuance are simulated.</p><div class="flex flex-wrap gap-2"><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">MongoDB Atlas</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">Socket.IO</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">Data source: DataMeet Timetables</span></div><p class="font-mono text-[10px] text-primary mt-4">LIVE DEMO</p></a>
+<a href="https://mediconnect-app-theta.vercel.app/" target="_blank" rel="noopener noreferrer" class="group bg-background p-8 md:p-10 hover:bg-secondary/50 transition-all duration-500 relative"><div class="flex items-start justify-between mb-6"><span class="font-mono text-[10px] text-muted-foreground/40 tracking-widest">PRJ_002</span><span class="text-primary">↗</span></div><h3 class="font-heading text-2xl md:text-3xl font-bold mb-3 group-hover:text-primary transition-colors">Smart Clinic – Patient Management System</h3><p class="text-sm text-muted-foreground leading-relaxed mb-6">A clinic management system for managing patient records, doctors, appointments, and medical records through a dashboard and API.</p><div class="flex flex-wrap gap-2"><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">React</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">Vite</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">Node.js</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">Express.js</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">MySQL</span></div><p class="font-mono text-[10px] text-primary mt-4">LIVE DEMO</p></a>
+<a href="https://github.com/manojcodes17/hirehub" target="_blank" rel="noopener noreferrer" class="group bg-background p-8 md:p-10 hover:bg-secondary/50 transition-all duration-500 relative"><div class="flex items-start justify-between mb-6"><span class="font-mono text-[10px] text-muted-foreground/40 tracking-widest">PRJ_003</span><span class="text-primary">↗</span></div><h3 class="font-heading text-2xl md:text-3xl font-bold mb-3 group-hover:text-primary transition-colors">HireHub – Job Portal</h3><p class="text-sm text-muted-foreground leading-relaxed mb-6">A full-stack job portal with separate job-seeker and recruiter workflows. It includes job browsing, saved and applied jobs, recruiter job management, applicant review, shortlisting, and interview scheduling.</p><div class="flex flex-wrap gap-2"><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">React</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">TypeScript</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">Vite</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">Node.js</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">Express.js</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">Prisma</span><span class="font-mono text-[10px] tracking-[0.1em] uppercase text-muted-foreground/50 border border-border px-2 py-1">SQLite</span></div><p class="font-mono text-[10px] text-primary mt-4">GITHUB</p></a></div></div></section>
+        <section id="philosophy" class="py-24 md:py-32 relative overflow-hidden"><div class="max-w-[1400px] mx-auto px-6 md:px-10"><div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center"><div class="lg:col-span-7"><p class="font-mono text-xs text-primary tracking-[0.2em] mb-6">— PERSONAL STATEMENT</p><h2 class="font-heading text-3xl md:text-5xl font-black tracking-tight leading-[1.2]">Build useful software,<br />keep learning,<br />solve real problems.</h2><p class="text-muted-foreground text-base md:text-lg mt-6 leading-relaxed max-w-md">I'm interested in software engineering, full-stack development, and artificial intelligence.</p></div><div class="lg:col-span-5"><div class="bg-white dark:bg-card border border-border/60 shadow-sm p-6 md:p-8"><p class="font-mono text-xs text-muted-foreground/60 tracking-[0.2em] mb-4">AREAS OF INTEREST</p><div class="flex flex-wrap gap-3"><span class="px-4 py-2 border border-border/60 font-mono text-xs tracking-wide text-foreground/80 hover:border-primary hover:text-primary hover:bg-primary/5 transition-all duration-300 rounded-full">Full-Stack Development</span><span class="px-4 py-2 border border-border/60 font-mono text-xs tracking-wide text-foreground/80 hover:border-primary hover:text-primary hover:bg-primary/5 transition-all duration-300 rounded-full">Artificial Intelligence</span><span class="px-4 py-2 border border-border/60 font-mono text-xs tracking-wide text-foreground/80 hover:border-primary hover:text-primary hover:bg-primary/5 transition-all duration-300 rounded-full">Software Engineering</span><span class="px-4 py-2 border border-border/60 font-mono text-xs tracking-wide text-foreground/80 hover:border-primary hover:text-primary hover:bg-primary/5 transition-all duration-300 rounded-full">Building Practical Products</span></div></div></div></div></div></section>
+        <section id="experience" class="py-24 md:py-32 relative overflow-hidden"><div class="absolute inset-0 bg-gradient-to-b from-background via-secondary/60 to-background"></div><div class="section-watermark flip">BUILD</div><div class="max-w-[1400px] mx-auto px-6 md:px-10 relative z-10"><p class="font-mono text-xs text-muted-foreground tracking-[0.15em] mb-4">BUILDING &amp; LEARNING</p><h2 class="font-heading text-4xl md:text-6xl font-black tracking-tight mb-16">ACADEMIC &amp; PROJECT EXPERIENCE <span class="text-primary">/</span></h2><div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-20"><div><h3 class="font-mono text-xs tracking-[0.2em] text-muted-foreground mb-8">/ PROJECT EXPERIENCE</h3><div class="space-y-0 divide-y divide-border/50">
+<div class="py-6 group hover:bg-white/[0.02] px-4 -mx-4 transition-colors"><p class="font-heading text-lg md:text-xl font-semibold group-hover:text-primary transition-colors">RailSeat</p><p class="text-sm text-muted-foreground mt-1">Personal Project</p><p class="text-sm text-muted-foreground mt-2">Train booking and seat selection with interactive coach layouts and real-time berth availability. Checkout and PNR issuance are simulated.</p></div>
+<div class="py-6 group hover:bg-white/[0.02] px-4 -mx-4 transition-colors"><p class="font-heading text-lg md:text-xl font-semibold group-hover:text-primary transition-colors">Smart Clinic</p><p class="text-sm text-muted-foreground mt-1">Academic SIP Project</p><p class="text-sm text-muted-foreground mt-2">Clinic system for managing patient records, doctors, appointments, and medical records through a dashboard and API.</p></div>
+<div class="py-6 group hover:bg-white/[0.02] px-4 -mx-4 transition-colors"><p class="font-heading text-lg md:text-xl font-semibold group-hover:text-primary transition-colors">HireHub</p><p class="text-sm text-muted-foreground mt-1">Project</p><p class="text-sm text-muted-foreground mt-2">Full-stack job portal with separate job-seeker and recruiter workflows.</p></div></div></div><div class="space-y-12"><div><h3 class="font-mono text-xs tracking-[0.2em] text-muted-foreground mb-8">/ AREAS OF INTEREST</h3><div class="flex flex-wrap gap-3"><span class="font-mono text-xs tracking-[0.05em] text-muted-foreground border border-border px-4 py-2 hover:border-primary/40 hover:text-primary transition-colors">Full-Stack Development</span><span class="font-mono text-xs tracking-[0.05em] text-muted-foreground border border-border px-4 py-2 hover:border-primary/40 hover:text-primary transition-colors">Artificial Intelligence</span><span class="font-mono text-xs tracking-[0.05em] text-muted-foreground border border-border px-4 py-2 hover:border-primary/40 hover:text-primary transition-colors">Software Engineering</span><span class="font-mono text-xs tracking-[0.05em] text-muted-foreground border border-border px-4 py-2 hover:border-primary/40 hover:text-primary transition-colors">Building Practical Products</span></div></div><div><h3 class="font-mono text-xs tracking-[0.2em] text-muted-foreground mb-8">/ CERTIFICATIONS</h3><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"><div class="flex items-center gap-3 py-3 px-4 border-l border-border/50 hover:border-primary transition-colors group"><span class="w-1.5 h-1.5 bg-primary/30 group-hover:bg-primary transition-colors flex-shrink-0"></span><span class="text-sm text-muted-foreground group-hover:text-foreground transition-colors">NPTEL — Research Methodology (Elite Certificate)</span></div></div></div></div></div></div></section>
+        <section class="_blank"></section>
+        <section id="insights" class="py-24 md:py-32 relative overflow-hidden"><div class="section-watermark">/</div><div class="max-w-[1400px] mx-auto px-6 md:px-10"><h2 class="font-heading text-4xl md:text-6xl font-black tracking-tight mb-16 text-center">AREAS OF INTEREST <span class="text-primary">/</span></h2><div class="grid grid-cols-1 md:grid-cols-3 gap-8"><div class="group border border-border/40 p-6 hover:border-primary/40 transition-all hover:-translate-y-1"><p class="font-mono text-[10px] text-primary/60 tracking-widest mb-3">INTEREST</p><h3 class="font-heading text-xl font-bold mb-2 group-hover:text-primary transition-colors">Full-Stack Development</h3><p class="text-sm text-muted-foreground">Interested in building practical full-stack applications.</p></div><div class="group border border-border/40 p-6 hover:border-primary/40 transition-all hover:-translate-y-1"><p class="font-mono text-[10px] text-primary/60 tracking-widest mb-3">INTEREST</p><h3 class="font-heading text-xl font-bold mb-2 group-hover:text-primary transition-colors">Artificial Intelligence</h3><p class="text-sm text-muted-foreground">An area of interest involving AI and practical software applications.</p></div><div class="group border border-border/40 p-6 hover:border-primary/40 transition-all hover:-translate-y-1"><p class="font-mono text-[10px] text-primary/60 tracking-widest mb-3">INTEREST</p><h3 class="font-heading text-xl font-bold mb-2 group-hover:text-primary transition-colors">Software Engineering</h3><p class="text-sm text-muted-foreground">Interested in solving real-world problems through code.</p></div></div></div></section>
+        <section id="my-works" class="py-24 md:py-32 relative overflow-hidden"><div class="max-w-[1400px] mx-auto px-6 md:px-10"><h2 class="font-heading text-4xl md:text-6xl font-black tracking-tight mb-4 text-center">DEVELOPMENT FOCUS <span class="text-primary">/</span></h2><p class="subtitle font-mono text-xs text-muted-foreground tracking-[0.15em] mb-16 text-center">AREAS OF INTEREST</p><div class="works-grid"><div class="work-item work-item--large"><div class="work-overlay"><div class="work-info"><h3 class="work-title">Full-Stack Development</h3><p class="work-category">Interested in building practical full-stack applications.</p></div></div></div><div class="work-item work-item--small"><div class="work-overlay"><div class="work-info"><h3 class="work-title">Artificial Intelligence</h3><p class="work-category">An area of interest involving AI and practical software applications.</p></div></div></div><div class="work-item work-item--small"><div class="work-overlay"><div class="work-info"><h3 class="work-title">Software Engineering</h3><p class="work-category">Interested in software engineering and solving real-world problems through code.</p></div></div></div><div class="work-item work-item--large"><div class="work-overlay"><div class="work-info"><h3 class="work-title">Building Practical Products</h3><p class="work-category">Enjoy building practical applications and exploring new technologies.</p></div></div></div></div></div></section>
+        <section class="_blank"></section>
+        <section id="open-source-deep" class="py-24 md:py-32 relative overflow-hidden"><div class="max-w-[1400px] mx-auto px-6 md:px-10"><h2 class="font-heading text-4xl md:text-6xl font-black tracking-tight mb-4 text-center">BUILDING &amp; LEARNING <span class="text-primary">/</span></h2><p class="subtitle font-mono text-xs text-muted-foreground tracking-[0.15em] mb-16 text-center">DEVELOPMENT INTERESTS</p><div class="grid grid-cols-1 md:grid-cols-3 gap-6"><div class="group border border-border/40 p-6 hover:border-primary/40 transition-all"><h3 class="font-heading text-xl font-bold mb-3 group-hover:text-primary transition-colors">Practical Software Products</h3><p class="text-sm text-muted-foreground leading-relaxed">Interested in building practical applications and solving real-world problems through code.</p></div><div class="group border border-border/40 p-6 hover:border-primary/40 transition-all"><h3 class="font-heading text-xl font-bold mb-3 group-hover:text-primary transition-colors">Full-Stack Development</h3><p class="text-sm text-muted-foreground leading-relaxed">Interested in building practical full-stack applications.</p></div><div class="group border border-border/40 p-6 hover:border-primary/40 transition-all"><h3 class="font-heading text-xl font-bold mb-3 group-hover:text-primary transition-colors">Artificial Intelligence</h3><p class="text-sm text-muted-foreground leading-relaxed">An area of interest involving AI and practical software applications.</p></div></div></div></section>
+
+
+
+        <p
+          class="text-center text-xs font-mono text-muted-foreground/60 mt-12"
+        >
+        Thanks for the inspiration.
+        </p>
+
+        <section class="_blank"></section>
+        <section id="contact" class="py-24 md:py-32 relative overflow-hidden"><div class="section-watermark flip">ME</div><div class="max-w-[1400px] mx-auto px-6 md:px-10"><h2 class="font-heading text-4xl md:text-6xl font-black tracking-tight mb-4">LET'S CONNECT <span class="text-primary">/</span></h2><p class="subtitle font-mono text-xs text-muted-foreground tracking-[0.15em] mb-16">OPEN TO OPPORTUNITIES</p><div class="grid grid-cols-1 lg:grid-cols-2 gap-16"><div class="space-y-0 divide-y divide-border/50">
+<a href="mailto:manojsk709@gmail.com" class="flex items-center justify-between py-5 group hover:bg-white/[0.02] px-4 -mx-4 transition-colors"><div class="flex items-center gap-4"><span class="font-heading text-sm font-semibold group-hover:text-primary transition-colors">Email</span><span class="font-mono text-xs text-muted-foreground">manojsk709@gmail.com</span></div><span class="text-primary">↗</span></a>
+<a href="https://github.com/manojcodes17" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-5 group hover:bg-white/[0.02] px-4 -mx-4 transition-colors"><div class="flex items-center gap-4"><span class="font-heading text-sm font-semibold group-hover:text-primary transition-colors">GitHub</span><span class="font-mono text-xs text-muted-foreground">@manojcodes17</span></div><span class="text-primary">↗</span></a>
+<a href="https://www.linkedin.com/in/manoj-s-k-17062a39a" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-5 group hover:bg-white/[0.02] px-4 -mx-4 transition-colors"><div class="flex items-center gap-4"><span class="font-heading text-sm font-semibold group-hover:text-primary transition-colors">LinkedIn</span><span class="font-mono text-xs text-muted-foreground">Manoj S K</span></div><span class="text-primary">↗</span></a>
+<a href="https://www.instagram.com/manoj17.0/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-5 group hover:bg-white/[0.02] px-4 -mx-4 transition-colors"><div class="flex items-center gap-4"><span class="font-heading text-sm font-semibold group-hover:text-primary transition-colors">Instagram</span><span class="font-mono text-xs text-muted-foreground">@manoj17.0</span></div><span class="text-primary">↗</span></a>
+</div><div><h3 class="font-mono text-xs tracking-[0.2em] text-muted-foreground mb-6">/ LOCATION</h3><div class="flex flex-wrap gap-3"><span class="font-mono text-xs tracking-[0.05em] text-muted-foreground border border-border px-4 py-2 hover:border-primary/40 hover:text-primary transition-colors">Bengaluru, Karnataka, India</span></div></div></div></div></section>
+        <footer class="border-t border-border py-8 mb-16">
+          <div
+            class="max-w-[1400px] mx-auto px-6 md:px-10 flex flex-col md:flex-row items-center justify-between gap-4"
+          >
+            <p
+              class="font-mono text-[10px] tracking-[0.2em] text-muted-foreground/40 uppercase"
+            >
+              © 2026 Manoj S K — All rights reserved
+            </p>
+            <p
+              class="font-mono text-[10px] tracking-[0.2em] text-muted-foreground/40 uppercase"
+            >
+              Computer Science Student / Bengaluru, Karnataka, India
+            </p>
+          </div>
+        </footer>
+      </div>
+      <div
+        class="fixed top-0 z-[100] flex max-h-screen w-full flex-col-reverse p-4 sm:bottom-0 sm:right-0 sm:top-auto sm:flex-col md:max-w-[420px]"
+      >
+        <div
+          class="fixed top-0 z-[100] flex max-h-screen w-full flex-col-reverse p-4 sm:bottom-0 sm:right-0 sm:top-auto sm:flex-col md:max-w-[420px]"
+        ></div>
+      </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script crossorigin="" src="../js/paper.js" type="module"></script>
+  </body>
+</html>
