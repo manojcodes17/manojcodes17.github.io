@@ -382,13 +382,14 @@
         const mm = gsap.matchMedia();
         mm.add('(min-width: 901px)', () => {
             const track = $('#pjTrack');
-            const dist = () => track.scrollWidth - innerWidth;
+            const dist = () => Math.max(0, track.scrollWidth - innerWidth);
+            const scrollDistance = () => Math.max(1, dist());
             const h = gsap.to(track, {
                 x: () => -dist(), ease: 'none',
-                scrollTrigger: { trigger: '#projects', start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true }
+                scrollTrigger: { trigger: '#projects', start: 'top top', end: () => '+=' + scrollDistance(), pin: true, scrub: 1, invalidateOnRefresh: true }
             });
-            gsap.to('.pj-progress i', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '#projects', start: 'top top', end: () => '+=' + dist(), scrub: true } });
-            $$('.pj').forEach(card => ScrollTrigger.create({ trigger: card, containerAnimation: h, start: 'left 88%', onEnter: () => dispatch(card), onLeaveBack: () => dispatch(card, false) }));
+            gsap.to('.pj-progress i', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '#projects', start: 'top top', end: () => '+=' + scrollDistance(), scrub: true } });
+            $$('.pj').forEach(card => watch(card));
         });
         mm.add('(max-width: 900px)', () => { $$('.pj').forEach(card => watch(card)); });
 
